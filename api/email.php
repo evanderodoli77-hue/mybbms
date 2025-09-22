@@ -15,13 +15,13 @@ function send_email($to, $subject, $message) {
         $mail->isSMTP();
         $mail->Host = 'smtp.gmail.com'; // Correct host
         $mail->SMTPAuth = true;
-        $mail->Username = 'evanderodoli77@gmail.com'; // Your Gmail address
-        $mail->Password = 'miol xors wqiu lcem'; // Your Gmail App Password
+        $mail->Username = 'username@gmail.com'; // Your Gmail address
+        $mail->Password = 'xxxxxxxxxxxxxx'; // Your Gmail App Password
         $mail->SMTPSecure = 'tls';
         $mail->Port = 587;
 
         // Recipients
-        $mail->setFrom('evanderodoli77@gmail.com', 'BBMS'); // Use your Gmail address
+        $mail->setFrom('username@gmail.com', 'BBMS'); // Use your Gmail address
         $mail->addAddress($to);
 
         // Content
