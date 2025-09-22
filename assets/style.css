@@ -1,0 +1,4 @@
+/* minimal styles */
+body { min-height: 100vh; }
+.table td, .table th { vertical-align: middle; }
+.modal .form-label { font-weight: 600; }
