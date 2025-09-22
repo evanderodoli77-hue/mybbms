@@ -13,13 +13,13 @@ try {
     $mail->isSMTP();
     $mail->Host = 'smtp.gmail.com';
     $mail->SMTPAuth   = true;
-    $mail->Username   = 'evanderodoli77@gmail.com';
-    $mail->Password   = 'miol xors wqiu lcem'; // App password
+    $mail->Username   = 'username@gmail.com';
+    $mail->Password   = 'xxxxxxxxxxx'; // App password
     $mail->SMTPSecure = 'tls';
-    $mail->Port       = 587;
+    $mail->Port       = 50505;
 
     // Recipients
-    $mail->setFrom('evanderodoli77@gmail.com', 'BBMS');
+    $mail->setFrom('username@gmail.com', 'BBMS');
     $mail->addAddress('recipient@example.com', 'Recipient');
 
     // Content
@@ -30,4 +30,5 @@ try {
     echo 'Message sent successfully!';
 } catch (Exception $e) {
     echo "Message could not be sent. Mailer Error: {$mail->ErrorInfo}";
+
 }
